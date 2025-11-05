@@ -216,3 +216,21 @@ export function InvoicesTableSkeleton() {
     </div>
   );
 }
+
+export function InvoicePageSkeleton() {
+  return (
+    <div className="w-full">
+      <div className="flex w-full items-center justify-between">
+        <div className={`${shimmer} h-8 w-36 overflow-hidden rounded-md bg-gray-100`} />
+      </div>
+      <div className="mt-4 flex items-center justify-between gap-2 md:mt-8">
+        <div className={`${shimmer} relative flex-1 overflow-hidden rounded-md bg-gray-100 h-[38px]`} />
+        <div className={`${shimmer} w-[111px] h-[38px] overflow-hidden rounded-md bg-gray-100`} />
+      </div>
+      <InvoicesTableSkeleton />
+      <div className="mt-5 flex w-full justify-end">
+        <div className={`${shimmer} h-8 w-[100px] overflow-hidden rounded-md bg-gray-100`} />
+      </div>
+    </div>
+  );
+}
